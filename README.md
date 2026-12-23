@@ -35,6 +35,7 @@ Beyond the tracks there is [King of the Hill](https://breachlab.org/battles/koth
 
 ### Code
 
+- [sshtriage](https://github.com/atobones/sshtriage): reads sshd logs and shows who was guessing passwords and whether anyone got in. Rust, no dependencies.
 - [breachlab-cli](https://github.com/atobones/breachlab-cli): Python SDK and command line client for BreachLab.
 - [breachlab-agent-starter](https://github.com/atobones/breachlab-agent-starter): a starter agent that plays BreachLab over SSH and records its runs.
 - [google-sheets-automation](https://github.com/atobones/google-sheets-automation): Google Apps Script automation examples for Sheets.

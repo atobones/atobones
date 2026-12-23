@@ -37,7 +37,6 @@ Beyond the tracks there is [King of the Hill](https://breachlab.org/battles/koth
 
 - [breachlab-cli](https://github.com/atobones/breachlab-cli): Python SDK and command line client for BreachLab.
 - [breachlab-agent-starter](https://github.com/atobones/breachlab-agent-starter): a starter agent that plays BreachLab over SSH and records its runs.
-- [instacleaner-bot](https://github.com/atobones/instacleaner-bot): Telegram bot that turns an Instagram link into a clean preview video card.
 - [google-sheets-automation](https://github.com/atobones/google-sheets-automation): Google Apps Script automation examples for Sheets.
 
 ### Contact
